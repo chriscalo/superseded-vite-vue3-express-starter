@@ -34,7 +34,7 @@
   },
   "devDependencies": {
     "chokidar": "^3.5.3",
-    "globby": "^13.1.1",
+    "globby": "^13.2.2",
     "hot-esm": "^1.4.1",
     "kill-port": "^1.6.1",
     "nodemon": "^3.1.14",
@@ -44,6 +44,12 @@
   "overrides": {
     "axios": "^0.36.0",
     "braces": "^3.0.3",
-    "picomatch@^2": "^2.3.2"
+    "picomatch@^2": "^2.3.2",
+    "2-thenable": {
+      "es5-ext": "^0.10.64"
+    },
+    "nodemon": {
+      "minimatch": "^11.0.8"
+    }
   }
 }
