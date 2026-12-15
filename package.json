@@ -4,6 +4,9 @@
   "description": "A starter repo for Vue 3 + Vite + Express",
   "author": "chris.calo@gmail.com (Chris Calo)",
   "type": "module",
+  "imports": {
+    "#/*": "./*"
+  },
   "engines": {
     "node": "^24.14.0 || >=25.4.0"
   },
@@ -19,7 +22,6 @@
   },
   "dependencies": {
     "@repeaterjs/repeater": "^3.0.4",
-    "~": "file:.",
     "2-thenable": "^1.0.0",
     "app-root-path": "^3.0.0",
     "caller": "^1.1.0",

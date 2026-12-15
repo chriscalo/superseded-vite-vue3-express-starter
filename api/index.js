@@ -1,4 +1,4 @@
-import { cjsify, watchFiles, Deferred } from "~/util/index.js";
+import { cjsify, watchFiles, Deferred } from "../util/index.js";
 
 const { __dirname } = cjsify(import.meta);
 const PRODUCTION = process.env.NODE_ENV === "production";

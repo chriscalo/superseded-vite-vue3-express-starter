@@ -10,7 +10,7 @@ Author: chris.calo@gmail.com (Chris Calo)
 
 <script>
   import { ref } from "vue";
-  import api from "@/util/api.js";
+  import api from "./util/api.js";
   
   export default {
     name: "App",
