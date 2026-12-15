@@ -1,7 +1,7 @@
 import express from "express";
-import { listen } from "~/util/index.js";
-import uiMiddleware from "~/ui/index.js";
-import apiMiddleware from "~/api/index.js";
+import { listen } from "#/util/index.js";
+import uiMiddleware from "#/ui/index.js";
+import apiMiddleware from "#/api/index.js";
 
 const server = express();
 

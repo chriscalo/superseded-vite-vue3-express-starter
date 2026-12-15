@@ -1,4 +1,4 @@
-import { run, cjsify, path } from "~/util/index.js";
+import { run, cjsify, path } from "#/util/index.js";
 
 const PRODUCTION = process.env.NODE_ENV === "production";
 const { __dirname } = cjsify(import.meta);
