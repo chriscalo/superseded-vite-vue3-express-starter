@@ -25,6 +25,7 @@
   },
   "dependencies": {
     "@repeaterjs/repeater": "^3.0.4",
+    "~": "file:.",
     "2-thenable": "^1.0.0",
     "app-root-path": "^3.0.0",
     "caller": "^1.1.0",
