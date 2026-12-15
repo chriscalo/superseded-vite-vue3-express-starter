@@ -1,5 +1,11 @@
 # vite-vue3-express-starter
 
+**This repository is superseded by
+[chriscalo/vite-vue-mpa](https://github.com/chriscalo/vite-vue-mpa).** Its
+Express API, mounted beside the pages in one server, now lives there, in one
+reference app for a Node.js server and a Vite-built Vue 3 multipage app. Start
+there. This repository stays only for its history.
+
 A template for Vite-powered Vue 3 project with an integrated Express API server.
 
 ## Development setup
